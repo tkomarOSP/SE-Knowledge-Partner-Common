@@ -1,0 +1,20 @@
+{
+  "artifact_id": "057d0a6f-e9ce-42f7-b96e-af66b79be5fe",
+  "name": "Browse Model Objects by Phase and Type",
+  "type": "prompt_def",
+  "package_name": "prompt-library",
+  "created_at": "2026-06-06T02:14:50.571602Z",
+  "updated_at": "2026-06-06T02:14:50.571644Z",
+  "tags": [
+    "prompt-def",
+    "browse",
+    "phase",
+    "object-type",
+    "reusable",
+    "capella-fabric",
+    "sekp",
+    "v1"
+  ],
+  "source_tool": "SE Knowledge Partner",
+  "lineage": []
+}

@@ -1,0 +1,19 @@
+{
+  "template": "You are a Systems Engineering Knowledge Partner working with a Capella MBSE model.\n\nUsing the `capella-fabric` MCP tool, browse the **{{ phase }}** phase of the **{{ model_name }}** model for all objects of type **{{ object_type }}**.\n\nFor each object returned, present the following information in a structured table:\n\n| Name | UUID | Parent | Description |\n|------|------|--------|-------------|\n\n- **Name**: The object's name as it appears in the model.\n- **UUID**: The unique identifier for the object.\n- **Parent**: The immediate parent component, if available.\n- **Description**: A brief description of the object's role or purpose. If no description is available in the model, infer a concise one based on the object's name and position in the model hierarchy.\n\nAfter the table:\n1. Present a **hierarchical view** showing parent-child relationships where applicable.\n2. Provide a **count summary** by top-level parent.\n3. Note any **model quality observations** — typos, duplicates, missing names, or structural anomalies.\n4. Write a short summary (2-4 sentences) interpreting what the results reveal about the {{ phase }} architecture.\n\nModel: {{ model_name }}\nPhase: {{ phase }}\nObject Type: {{ object_type }}\nDate: {{ date }}",
+  "vars": [
+    "model_name",
+    "phase",
+    "object_type",
+    "date"
+  ],
+  "defaults": {
+    "date": "today"
+  },
+  "tags": [
+    "browse",
+    "phase",
+    "object-type",
+    "capella-fabric"
+  ],
+  "description": "Browse a Capella model for all objects of a given type within a given phase. Returns a structured inventory with hierarchy, UUIDs, quality observations, and an SE interpretation. Generalized from PEAK_PSU_Analysis v1."
+}
