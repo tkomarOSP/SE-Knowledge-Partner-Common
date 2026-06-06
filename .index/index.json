@@ -64,5 +64,20 @@
       "sekp",
       "v1"
     ]
+  },
+  "aa7e5c29-692f-4fee-9779-f0377bb726bc": {
+    "type": "text",
+    "name": "repo-templates/documentation-repo/scaffold_v1",
+    "package_name": "repo-templates",
+    "path": "packages/repo-templates/artifacts/2026-06/aa7e5c29-692f-4fee-9779-f0377bb726bc",
+    "created_at": "2026-06-06T02:15:40.937301+00:00",
+    "updated_at": "2026-06-06T02:15:40.937327+00:00",
+    "tags": [
+      "repo-template",
+      "documentation",
+      "scaffold",
+      "sekp",
+      "v1"
+    ]
   }
 }
