@@ -1,0 +1,18 @@
+{
+  "artifact_id": "17cb41d0-37dc-49b0-bb7c-a322c22a7d61",
+  "name": "Artifact Viewer — Live Connect Architecture: Lessons Learned",
+  "type": "text",
+  "package_name": "reference",
+  "created_at": "2026-06-07T01:59:06.353047Z",
+  "updated_at": "2026-06-07T01:59:06.353075Z",
+  "tags": [
+    "reference",
+    "architecture",
+    "lessons-learned",
+    "artifact-viewer",
+    "sekp",
+    "constraints"
+  ],
+  "source_tool": "SE Knowledge Partner",
+  "lineage": []
+}

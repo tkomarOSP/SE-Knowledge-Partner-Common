@@ -95,5 +95,21 @@
       "phases",
       "sekp"
     ]
+  },
+  "17cb41d0-37dc-49b0-bb7c-a322c22a7d61": {
+    "type": "text",
+    "name": "Artifact Viewer \u2014 Live Connect Architecture: Lessons Learned",
+    "package_name": "reference",
+    "path": "packages/reference/artifacts/2026-06/17cb41d0-37dc-49b0-bb7c-a322c22a7d61",
+    "created_at": "2026-06-07T01:59:06.353047+00:00",
+    "updated_at": "2026-06-07T01:59:06.353075+00:00",
+    "tags": [
+      "reference",
+      "architecture",
+      "lessons-learned",
+      "artifact-viewer",
+      "sekp",
+      "constraints"
+    ]
   }
 }
